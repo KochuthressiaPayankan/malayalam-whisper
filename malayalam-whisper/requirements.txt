@@ -1,0 +1,8 @@
+transformers>=4.46,<5
+datasets==3.6.0
+accelerate>=0.34
+soundfile
+librosa
+jiwer
+matplotlib
+gradio

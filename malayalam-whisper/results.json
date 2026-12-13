@@ -1,0 +1,21 @@
+{
+  "before": {
+    "test_loss": 5.035458564758301,
+    "test_model_preparation_time": 0.0061,
+    "test_wer": 2.024632993281911,
+    "test_cer": 1.3027610196206316,
+    "test_runtime": 526.7761,
+    "test_samples_per_second": 1.291,
+    "test_steps_per_second": 0.161
+  },
+  "after": {
+    "test_loss": 0.10663513094186783,
+    "test_model_preparation_time": 0.0061,
+    "test_wer": 0.8372729534710127,
+    "test_cer": 0.31490841893581173,
+    "test_runtime": 530.2723,
+    "test_samples_per_second": 1.282,
+    "test_steps_per_second": 0.16,
+    "epoch": 3.658536585365854
+  }
+}
